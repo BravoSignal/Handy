@@ -900,6 +900,14 @@
           "details": "Handy'nin yerel konuşmadan metne dönüştürme özelliği transcribe.cpp ve ggml üzerine kuruludur. Georgi Gerganov'a ve katkıda bulunanlara harika çalışmaları için teşekkür ederiz."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Bulut transkripsiyonu",
+      "label": "Groq ile yazıya dök",
+      "description": "Yerel model yerine kaydınızı Groq’un Whisper hizmetine gönderir. Faturalandırmasız bir hesabın anahtarıyla ücretsizdir; sınırlar geçerlidir.",
+      "apiKey": "Groq API anahtarı",
+      "apiKeyDescription": "Groq ile son işleme için de kullanılır.",
+      "getKey": "Ücretsiz anahtar al"
     }
   },
   "footer": {

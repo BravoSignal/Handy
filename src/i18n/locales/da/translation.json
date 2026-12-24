@@ -900,6 +900,14 @@
           "details": "Handys lokale tale-til-tekst funktionalitet er bygget på transcribe.cpp og ggml. Tak for det fantastiske arbejde af Georgi Gerganov og bidragyderne."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Cloud-transskription",
+      "label": "Transskribér med Groq",
+      "description": "Sender din optagelse til Whisper hos Groq i stedet for at bruge den lokale model. Gratis med en nøgle fra en konto uden betaling; der er grænser.",
+      "apiKey": "Groq API-nøgle",
+      "apiKeyDescription": "Bruges også til efterbehandling med Groq.",
+      "getKey": "Få en gratis nøgle"
     }
   },
   "footer": {

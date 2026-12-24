@@ -900,6 +900,14 @@
           "details": "La transcripció local de veu a text del Handy es basa en el transcribe.cpp i el ggml. Gràcies a la gran feina de Georgi Gerganov i dels col·laboradors."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Transcripció al núvol",
+      "label": "Transcriu amb Groq",
+      "description": "Envia l’enregistrament al Whisper de Groq en lloc d’usar el model local. Gratuït amb una clau d’un compte sense facturació; hi ha límits.",
+      "apiKey": "Clau API de Groq",
+      "apiKeyDescription": "També s’usa per al postprocessament amb Groq.",
+      "getKey": "Aconsegueix una clau gratuïta"
     }
   },
   "footer": {

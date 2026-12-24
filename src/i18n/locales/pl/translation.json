@@ -900,6 +900,14 @@
           "details": "Handy używa ggml do szybkiego, lokalnego przetwarzania mowy na tekst. Dzięki niesamowitej pracy Georgi Gerganova i współtwórców."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Transkrypcja w chmurze",
+      "label": "Transkrybuj przez Groq",
+      "description": "Wysyła nagranie do Whisper w Groq zamiast używać modelu lokalnego. Bezpłatnie z kluczem z konta bez płatności; obowiązują limity.",
+      "apiKey": "Klucz API Groq",
+      "apiKeyDescription": "Używany także do przetwarzania końcowego przez Groq.",
+      "getKey": "Pobierz darmowy klucz"
     }
   },
   "footer": {

@@ -900,6 +900,14 @@
           "details": "Handy usa ggml per il riconoscimento vocale veloce in locale. Grazie a Georgi Gerganov e collaboratori per il fantastico lavoro."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Trascrizione nel cloud",
+      "label": "Trascrivi con Groq",
+      "description": "Invia la registrazione a Whisper di Groq invece di usare il modello locale. Gratis con una chiave di un account senza fatturazione; si applicano limiti.",
+      "apiKey": "Chiave API Groq",
+      "apiKeyDescription": "Usata anche per la post-elaborazione con Groq.",
+      "getKey": "Ottieni una chiave gratuita"
     }
   },
   "footer": {

@@ -900,6 +900,14 @@
           "details": "Handy 使用 ggml 进行快速的本地语音转文字处理。感谢 Georgi Gerganov 和贡献者们的出色工作。"
         }
       }
+    },
+    "groqTranscription": {
+      "title": "云端转录",
+      "label": "使用 Groq 转录",
+      "description": "将录音发送到 Groq 的 Whisper，而不使用本地模型。使用未设置付款方式账户的密钥即可免费，有用量限制。",
+      "apiKey": "Groq API 密钥",
+      "apiKeyDescription": "也用于通过 Groq 进行后处理。",
+      "getKey": "获取免费密钥"
     }
   },
   "footer": {

@@ -900,6 +900,14 @@
           "details": "Fitur ucapan-ke-teks lokal Handy dibangun menggunakan transcribe.cpp dan ggml. Terima kasih kepada Georgi Gerganov dan para kontributor atas karya luar biasa mereka."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Transkripsi Cloud",
+      "label": "Transkripsikan dengan Groq",
+      "description": "Mengirim rekaman Anda ke Whisper milik Groq alih-alih memakai model lokal. Gratis dengan kunci dari akun tanpa penagihan; ada batasan.",
+      "apiKey": "Kunci API Groq",
+      "apiKeyDescription": "Juga dipakai untuk pascapemrosesan dengan Groq.",
+      "getKey": "Dapatkan kunci gratis"
     }
   },
   "footer": {

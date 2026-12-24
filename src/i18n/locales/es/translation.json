@@ -900,6 +900,14 @@
           "details": "El habla a texto local de Handy está construido sobre transcribe.cpp y ggml. Gracias al increíble trabajo de Georgi Gerganov y colaboradores."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Transcripción en la nube",
+      "label": "Transcribir con Groq",
+      "description": "Envía tu grabación a Whisper de Groq en lugar de usar el modelo local. Gratis con una clave de una cuenta sin facturación; hay límites.",
+      "apiKey": "Clave API de Groq",
+      "apiKeyDescription": "También se usa para el posprocesamiento con Groq.",
+      "getKey": "Obtener una clave gratuita"
     }
   },
   "footer": {

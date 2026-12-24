@@ -900,6 +900,14 @@
           "details": "Handy sử dụng ggml để xử lý chuyển đổi giọng nói thành văn bản nhanh, cục bộ. Cảm ơn công việc tuyệt vời của Georgi Gerganov và các cộng tác viên."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Chép lời trên đám mây",
+      "label": "Chép lời bằng Groq",
+      "description": "Gửi bản ghi đến Whisper của Groq thay vì dùng mô hình trên máy. Miễn phí với khóa từ tài khoản không có thanh toán; có giới hạn.",
+      "apiKey": "Khóa API Groq",
+      "apiKeyDescription": "Cũng dùng cho hậu xử lý bằng Groq.",
+      "getKey": "Lấy khóa miễn phí"
     }
   },
   "footer": {

@@ -900,6 +900,14 @@
           "details": "Handy のローカルの音声からテキストへの文字起こしは transcribe.cpp と ggml を基盤としています。Georgi Gerganov 氏と貢献者の皆様の素晴らしい仕事に感謝します。"
         }
       }
+    },
+    "groqTranscription": {
+      "title": "クラウド文字起こし",
+      "label": "Groq で文字起こし",
+      "description": "ローカルモデルの代わりに、録音を Groq の Whisper に送信します。請求設定のないアカウントのキーなら無料です（利用上限あり）。",
+      "apiKey": "Groq API キー",
+      "apiKeyDescription": "Groq での後処理にも使用します。",
+      "getKey": "無料キーを取得"
     }
   },
   "footer": {

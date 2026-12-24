@@ -900,6 +900,14 @@
           "details": "Handy používá ggml pro rychlé lokální zpracování řeči na text. Díky skvělé práci Georgiho Gerganova a přispěvatelů."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Cloudový přepis",
+      "label": "Přepisovat pomocí Groq",
+      "description": "Odešle nahrávku do služby Whisper od Groq místo použití místního modelu. Zdarma s klíčem z účtu bez fakturace; platí limity.",
+      "apiKey": "API klíč Groq",
+      "apiKeyDescription": "Používá se také pro následné zpracování přes Groq.",
+      "getKey": "Získat bezplatný klíč"
     }
   },
   "footer": {

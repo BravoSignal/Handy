@@ -900,6 +900,14 @@
           "details": "O Handy usa ggml para processamento rápido e local de fala para texto. Agradecemos ao incrível trabalho de Georgi Gerganov e colaboradores."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Transcrição na nuvem",
+      "label": "Transcrever com Groq",
+      "description": "Envia a gravação para o Whisper da Groq em vez de usar o modelo local. Grátis com uma chave de uma conta sem cobrança; há limites.",
+      "apiKey": "Chave de API da Groq",
+      "apiKeyDescription": "Também usada no pós-processamento com Groq.",
+      "getKey": "Obter uma chave grátis"
     }
   },
   "footer": {

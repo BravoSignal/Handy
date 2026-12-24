@@ -900,6 +900,14 @@
           "details": "A Handy helyi beszédfelismerése a transcribe.cpp-re és a ggml-re épül. Köszönet Georgi Gerganov és a közreműködők csodálatos munkájáért."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Felhőalapú átírás",
+      "label": "Átírás Groq segítségével",
+      "description": "A felvételt a Groq Whisper szolgáltatásának küldi a helyi modell helyett. Ingyenes számlázás nélküli fiók kulcsával; korlátok érvényesek.",
+      "apiKey": "Groq API-kulcs",
+      "apiKeyDescription": "A Groq utófeldolgozáshoz is ezt használja.",
+      "getKey": "Ingyenes kulcs igénylése"
     }
   },
   "footer": {

@@ -900,6 +900,14 @@
           "details": "Handy utilise ggml pour un traitement rapide et local de la parole en texte. Merci au travail incroyable de Georgi Gerganov et des contributeurs."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Transcription dans le cloud",
+      "label": "Transcrire avec Groq",
+      "description": "Envoie votre enregistrement à Whisper chez Groq au lieu d’utiliser le modèle local. Gratuit avec une clé d’un compte sans facturation ; des limites s’appliquent.",
+      "apiKey": "Clé API Groq",
+      "apiKeyDescription": "Sert aussi au post-traitement avec Groq.",
+      "getKey": "Obtenir une clé gratuite"
     }
   },
   "footer": {

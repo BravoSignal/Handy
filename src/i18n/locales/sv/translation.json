@@ -900,6 +900,14 @@
           "details": "Handy använder ggml för snabb, lokal tal-till-text-behandling. Tack till det fantastiska arbete som utförts av Georgi Gerganov med medarbetare."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Molntranskribering",
+      "label": "Transkribera med Groq",
+      "description": "Skickar inspelningen till Groqs Whisper i stället för att använda den lokala modellen. Gratis med en nyckel från ett konto utan fakturering; gränser gäller.",
+      "apiKey": "Groq API-nyckel",
+      "apiKeyDescription": "Används även för efterbehandling med Groq.",
+      "getKey": "Skaffa en gratis nyckel"
     }
   },
   "footer": {

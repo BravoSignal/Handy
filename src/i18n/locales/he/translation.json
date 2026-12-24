@@ -900,6 +900,14 @@
           "details": "Handy משתמש ב-ggml לתמלול מהיר ומקומי. תודה לעבודה המדהימה של Georgi Gerganov וכל התורמים."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "תמלול בענן",
+      "label": "תמלול באמצעות Groq",
+      "description": "שולח את ההקלטה ל-Whisper של Groq במקום להשתמש במודל המקומי. חינם עם מפתח מחשבון ללא חיוב; יש מגבלות.",
+      "apiKey": "מפתח API של Groq",
+      "apiKeyDescription": "משמש גם לעיבוד לאחר התמלול עם Groq.",
+      "getKey": "קבלת מפתח חינם"
     }
   },
   "footer": {

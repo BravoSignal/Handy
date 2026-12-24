@@ -900,6 +900,14 @@
           "details": "Handy's local speech-to-text is built on transcribe.cpp and ggml. Thanks to the amazing work by Georgi Gerganov and contributors."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Cloud Transcription",
+      "label": "Transcribe with Groq",
+      "description": "Sends your recording to Groq’s Whisper instead of using the local model. Free with a key from an account without billing; limits apply.",
+      "apiKey": "Groq API Key",
+      "apiKeyDescription": "Also used for post-processing with Groq.",
+      "getKey": "Get a free key"
     }
   },
   "footer": {

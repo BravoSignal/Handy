@@ -900,6 +900,14 @@
           "details": "Handy's lokale spraak-naar-tekst is gebouwd op transcribe.cpp en ggml. Met dank aan het geweldige werk van Georgi Gerganov en alle bijdragers."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "Cloudtranscriptie",
+      "label": "Transcriberen met Groq",
+      "description": "Stuurt je opname naar Whisper van Groq in plaats van het lokale model te gebruiken. Gratis met een sleutel van een account zonder facturering; er gelden limieten.",
+      "apiKey": "Groq API-sleutel",
+      "apiKeyDescription": "Wordt ook gebruikt voor nabewerking met Groq.",
+      "getKey": "Gratis sleutel ophalen"
     }
   },
   "footer": {

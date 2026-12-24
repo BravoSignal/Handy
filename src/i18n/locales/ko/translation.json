@@ -900,6 +900,14 @@
           "details": "Handy는 빠르고 로컬 음성-텍스트 처리를 위해 ggml를 사용합니다. Georgi Gerganov와 기여자들의 놀라운 작업에 감사드립니다."
         }
       }
+    },
+    "groqTranscription": {
+      "title": "클라우드 받아쓰기",
+      "label": "Groq로 받아쓰기",
+      "description": "로컬 모델 대신 녹음을 Groq의 Whisper로 보냅니다. 결제 정보가 없는 계정의 키로는 무료이며 사용 한도가 있습니다.",
+      "apiKey": "Groq API 키",
+      "apiKeyDescription": "Groq 후처리에도 사용됩니다.",
+      "getKey": "무료 키 받기"
     }
   },
   "footer": {
