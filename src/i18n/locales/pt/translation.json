@@ -19,7 +19,8 @@
     "postProcessing": "Pós-Processamento",
     "history": "Histórico",
     "debug": "Depuração",
-    "about": "Sobre"
+    "about": "Sobre",
+    "smartDictation": "Ditado inteligente"
   },
   "onboarding": {
     "customModelDescription": "Não suportado oficialmente",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automático",
           "pushToTalk": "Segurar",
-          "toggle": "Alternar"
+          "toggle": "Alternar",
+          "doubleTapLock": "Toque duplo"
         },
         "descriptions": {
           "hold_or_toggle": "Segure para gravar ou toque para alternar",
           "push_to_talk": "Grava enquanto você mantém o atalho pressionado",
-          "toggle": "Toque no atalho para começar a gravar, toque novamente para parar"
+          "toggle": "Toque no atalho para começar a gravar, toque novamente para parar",
+          "double_tap_lock": "Segure para gravar ou toque duas vezes para travar; um toque para"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Chave de API da Groq",
       "apiKeyDescription": "Também usada no pós-processamento com Groq.",
       "getKey": "Obter uma chave grátis"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Áudio, última hora",
+        "day": "Áudio, últimas 24 horas",
+        "requests": "Gravações, últimas 24 horas",
+        "note": "Plano gratuito da Groq. Só é contado o que este computador enviou."
+      },
+      "style": {
+        "title": "Estilos de IA",
+        "label": "Reescrever ditados",
+        "description": "Um modelo na Groq ajusta o que você diz: autocorreções, listas e tom. Requer a chave da Groq.",
+        "instructions": "Suas instruções",
+        "options": {
+          "off": "Desligado",
+          "clean": "Limpo",
+          "email": "E-mail",
+          "chat": "Chat",
+          "prompt": "Prompt de IA",
+          "notes": "Notas",
+          "custom": "Personalizado"
+        }
+      },
+      "commands": {
+        "title": "Fala",
+        "voice": "Comandos de voz",
+        "voiceDescription": "Diga “new line” ou “new paragraph” e termine com “press enter” para enviar. Apenas inglês e alemão.",
+        "command": "Modo de comando",
+        "commandDescription": "Selecione um texto e diga “Hey Handy” e o que deseja. Sem seleção, um texto novo é escrito. Requer a chave da Groq."
+      },
+      "snippets": {
+        "title": "Trechos",
+        "trigger": "O que você diz",
+        "text": "O que é colado"
+      },
+      "dictionary": {
+        "title": "Dicionário",
+        "learn": "Aprender com correções",
+        "learnDescription": "Se você corrigir um nome ou termo logo após ditar, o Handy o adiciona às palavras personalizadas. O campo de texto é lido apenas neste computador."
+      }
     }
   },
   "footer": {

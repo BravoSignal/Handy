@@ -391,6 +391,57 @@ async changeGroqTranscriptionSetting(enabled: boolean) : Promise<Result<null, st
     else return { status: "error", error: e  as any };
 }
 },
+async changeDictationStyleSetting(style: DictationStyle) : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("change_dictation_style_setting", { style }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async changeCustomStyleInstructionsSetting(instructions: string) : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("change_custom_style_instructions_setting", { instructions }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async changeVoiceCommandsSetting(enabled: boolean) : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("change_voice_commands_setting", { enabled }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async changeCommandModeSetting(enabled: boolean) : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("change_command_mode_setting", { enabled }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async changeLearnCorrectionsSetting(enabled: boolean) : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("change_learn_corrections_setting", { enabled }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async updateSnippets(snippets: Snippet[]) : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("update_snippets", { snippets }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async getGroqUsage() : Promise<GroqUsage> {
+    return await TAURI_INVOKE("get_groq_usage");
+},
 async changeLazyStreamCloseSetting(enabled: boolean) : Promise<Result<null, string>> {
     try {
     return { status: "ok", data: await TAURI_INVOKE("change_lazy_stream_close_setting", { enabled }) };
@@ -1145,7 +1196,23 @@ spoken_languages?: string[]; overlay_position?: OverlayPosition; debug_mode?: bo
  * Transcribe dictations with Groq's hosted Whisper instead of the local
  * model. Uses the Groq key in `post_process_api_keys`.
  */
-groq_transcription?: boolean; app_language?: string; theme?: Theme; experimental_enabled?: boolean; lazy_stream_close?: boolean; 
+groq_transcription?: boolean; 
+/**
+ * AI rewrite of live dictations; needs the Groq key.
+ */
+dictation_style?: DictationStyle; custom_style_instructions?: string; 
+/**
+ * "New line", "new paragraph" and "press enter" while dictating.
+ */
+voice_commands?: boolean; 
+/**
+ * "Hey Handy, ..." rewrites the selected text; needs the Groq key.
+ */
+command_mode?: boolean; snippets?: Snippet[]; 
+/**
+ * Windows: add words the user corrects after a paste to `custom_words`.
+ */
+learn_corrections?: boolean; app_language?: string; theme?: Theme; experimental_enabled?: boolean; lazy_stream_close?: boolean; 
 /**
  * Experimental, macOS only: move a Bluetooth headset (AirPods) to this
  * Mac while recording, so its microphone does not return silence while
@@ -1226,6 +1293,18 @@ export type ChineseScript =
 "traditional_hk"
 export type ClipboardHandling = "dont_modify" | "copy_to_clipboard"
 export type CustomSounds = { start: boolean; stop: boolean }
+/**
+ * How an AI model rewrites a dictation before it is pasted.
+ */
+export type DictationStyle = "off" | "clean" | "email" | "chat" | "prompt" | "notes" | "custom"
+/**
+ * Use within the last hour and the last 24 hours, with the free limits.
+ */
+export type GroqUsage = { hour_seconds: number; hour_limit_seconds: number; day_seconds: number; day_limit_seconds: number; day_requests: number; day_limit_requests: number }
+/**
+ * A text pasted in place of a short spoken trigger.
+ */
+export type Snippet = { trigger: string; text: string }
 export type GpuDeviceOption = { id: string; name: string; total_vram_mb: number }
 export type HistoryEntry = { id: number; file_name: string; timestamp: number; saved: boolean; title: string; transcription_text: string; post_processed_text: string | null; post_process_prompt: string | null; post_process_requested: boolean; 
 /**
@@ -1483,7 +1562,12 @@ export type ShortcutActivation =
  * next press. Which one it was is decided by how long the key was held
  * (`hold_threshold_ms`).
  */
-"hold_or_toggle"
+"hold_or_toggle" | 
+/**
+ * Hold to record and release to stop, or tap twice to keep recording
+ * until the next press.
+ */
+"double_tap_lock"
 export type ShortcutBinding = { id: string; name: string; description: string; default_binding: string; current_binding: string }
 export type SoundTheme = "marimba" | "pop" | "custom"
 /**

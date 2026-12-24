@@ -8,6 +8,8 @@ import type {
   ChineseScript,
   TranscribeAcceleratorSetting,
   ShortcutActivation,
+  DictationStyle,
+  Snippet,
   VadBackend,
   LanguageDetectionMode,
 } from "@/bindings";
@@ -170,6 +172,16 @@ const settingUpdaters: {
     commands.changeMuteWhileRecordingSetting(value as boolean),
   groq_transcription: (value) =>
     commands.changeGroqTranscriptionSetting(value as boolean),
+  dictation_style: (value) =>
+    commands.changeDictationStyleSetting(value as DictationStyle),
+  custom_style_instructions: (value) =>
+    commands.changeCustomStyleInstructionsSetting(value as string),
+  voice_commands: (value) =>
+    commands.changeVoiceCommandsSetting(value as boolean),
+  command_mode: (value) => commands.changeCommandModeSetting(value as boolean),
+  learn_corrections: (value) =>
+    commands.changeLearnCorrectionsSetting(value as boolean),
+  snippets: (value) => commands.updateSnippets(value as Snippet[]),
   append_trailing_space: (value) =>
     commands.changeAppendTrailingSpaceSetting(value as boolean),
   log_level: (value) => commands.setLogLevel(value as any),

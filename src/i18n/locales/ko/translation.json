@@ -19,7 +19,8 @@
     "postProcessing": "후처리",
     "history": "히스토리",
     "debug": "디버그",
-    "about": "정보"
+    "about": "정보",
+    "smartDictation": "스마트 받아쓰기"
   },
   "onboarding": {
     "customModelDescription": "공식 지원되지 않음",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "자동",
           "pushToTalk": "길게 누르기",
-          "toggle": "전환"
+          "toggle": "전환",
+          "doubleTapLock": "두 번 탭"
         },
         "descriptions": {
           "hold_or_toggle": "길게 누르면 녹음, 탭하면 전환",
           "push_to_talk": "단축키를 누르고 있는 동안 녹음합니다",
-          "toggle": "단축키를 탭하면 녹음을 시작하고, 다시 탭하면 중지합니다"
+          "toggle": "단축키를 탭하면 녹음을 시작하고, 다시 탭하면 중지합니다",
+          "double_tap_lock": "길게 눌러 녹음하거나 두 번 탭해 고정, 한 번 탭하면 중지"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Groq API 키",
       "apiKeyDescription": "Groq 후처리에도 사용됩니다.",
       "getKey": "무료 키 받기"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "오디오, 최근 1시간",
+        "day": "오디오, 최근 24시간",
+        "requests": "녹음, 최근 24시간",
+        "note": "Groq 무료 요금제입니다. 이 컴퓨터에서 보낸 것만 계산합니다."
+      },
+      "style": {
+        "title": "AI 스타일",
+        "label": "받아쓰기 다시 쓰기",
+        "description": "Groq의 모델이 말실수 정정, 목록, 어조를 다듬습니다. Groq 키가 필요합니다.",
+        "instructions": "내 지시문",
+        "options": {
+          "off": "끔",
+          "clean": "정리",
+          "email": "이메일",
+          "chat": "채팅",
+          "prompt": "AI 프롬프트",
+          "notes": "메모",
+          "custom": "사용자 지정"
+        }
+      },
+      "commands": {
+        "title": "말하기",
+        "voice": "음성 명령",
+        "voiceDescription": "“new line” 또는 “new paragraph”라고 말하고, 끝에 “press enter”로 전송합니다. 영어와 독일어만 지원합니다.",
+        "command": "명령 모드",
+        "commandDescription": "텍스트를 선택하고 “Hey Handy” 뒤에 요청을 말하세요. 선택이 없으면 새로 작성합니다. Groq 키가 필요합니다."
+      },
+      "snippets": {
+        "title": "상용구",
+        "trigger": "말하는 문구",
+        "text": "붙여넣을 내용"
+      },
+      "dictionary": {
+        "title": "사전",
+        "learn": "수정에서 학습",
+        "learnDescription": "받아쓴 직후 이름이나 용어를 고치면 사용자 단어에 추가합니다. 텍스트 칸은 이 컴퓨터에서만 읽습니다."
+      }
     }
   },
   "footer": {

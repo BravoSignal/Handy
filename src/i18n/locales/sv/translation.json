@@ -19,7 +19,8 @@
     "postProcessing": "Efterbearbetning",
     "history": "Historik",
     "debug": "Felsökning",
-    "about": "Om"
+    "about": "Om",
+    "smartDictation": "Smart diktering"
   },
   "onboarding": {
     "customModelDescription": "Stöds inte officiellt",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automatiskt",
           "pushToTalk": "Håll",
-          "toggle": "Växla"
+          "toggle": "Växla",
+          "doubleTapLock": "Dubbeltryck"
         },
         "descriptions": {
           "hold_or_toggle": "Håll nere för att spela in eller tryck kort för att växla",
           "push_to_talk": "Spelar in så länge du håller genvägen nedtryckt",
-          "toggle": "Tryck på genvägen för att starta inspelningen, tryck igen för att stoppa"
+          "toggle": "Tryck på genvägen för att starta inspelningen, tryck igen för att stoppa",
+          "double_tap_lock": "Håll för att spela in, eller tryck två gånger för att låsa; ett tryck stoppar"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Groq API-nyckel",
       "apiKeyDescription": "Används även för efterbehandling med Groq.",
       "getKey": "Skaffa en gratis nyckel"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Ljud, senaste timmen",
+        "day": "Ljud, senaste 24 timmarna",
+        "requests": "Inspelningar, senaste 24 timmarna",
+        "note": "Groqs gratisplan. Endast det den här datorn skickat räknas."
+      },
+      "style": {
+        "title": "AI-stilar",
+        "label": "Skriv om dikteringar",
+        "description": "En modell hos Groq putsar det du säger: självrättelser, listor och ton. Kräver Groq-nyckeln.",
+        "instructions": "Dina instruktioner",
+        "options": {
+          "off": "Av",
+          "clean": "Städad",
+          "email": "E-post",
+          "chat": "Chatt",
+          "prompt": "AI-prompt",
+          "notes": "Anteckningar",
+          "custom": "Anpassad"
+        }
+      },
+      "commands": {
+        "title": "Tal",
+        "voice": "Röstkommandon",
+        "voiceDescription": "Säg “new line” eller “new paragraph” och avsluta med “press enter” för att skicka. Endast engelska och tyska.",
+        "command": "Kommandoläge",
+        "commandDescription": "Markera text och säg “Hey Handy” och vad du vill. Utan markering skrivs ny text. Kräver Groq-nyckeln."
+      },
+      "snippets": {
+        "title": "Textsnuttar",
+        "trigger": "Det du säger",
+        "text": "Det som klistras in"
+      },
+      "dictionary": {
+        "title": "Ordbok",
+        "learn": "Lär av rättelser",
+        "learnDescription": "Rättar du ett namn eller en term direkt efter dikteringen lägger Handy till det bland egna ord. Textfältet läses bara på den här datorn."
+      }
     }
   },
   "footer": {

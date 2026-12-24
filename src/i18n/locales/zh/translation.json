@@ -19,7 +19,8 @@
     "postProcessing": "后处理",
     "history": "历史记录",
     "debug": "调试",
-    "about": "关于"
+    "about": "关于",
+    "smartDictation": "智能听写"
   },
   "onboarding": {
     "customModelDescription": "非官方支持",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "自动",
           "pushToTalk": "按住",
-          "toggle": "切换"
+          "toggle": "切换",
+          "doubleTapLock": "双击"
         },
         "descriptions": {
           "hold_or_toggle": "按住录音，或轻按切换",
           "push_to_talk": "按住快捷键期间录音",
-          "toggle": "轻按快捷键开始录音，再次轻按停止"
+          "toggle": "轻按快捷键开始录音，再次轻按停止",
+          "double_tap_lock": "按住录音，或连按两次锁定录音，再按一次停止"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Groq API 密钥",
       "apiKeyDescription": "也用于通过 Groq 进行后处理。",
       "getKey": "获取免费密钥"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "音频（最近 1 小时）",
+        "day": "音频（最近 24 小时）",
+        "requests": "录音次数（最近 24 小时）",
+        "note": "Groq 免费套餐。仅统计本机发送的内容。"
+      },
+      "style": {
+        "title": "AI 风格",
+        "label": "改写听写内容",
+        "description": "由 Groq 上的模型整理口述内容：改口、列表和语气。需要 Groq 密钥。",
+        "instructions": "你的指令",
+        "options": {
+          "off": "关闭",
+          "clean": "整理",
+          "email": "邮件",
+          "chat": "聊天",
+          "prompt": "AI 提示词",
+          "notes": "笔记",
+          "custom": "自定义"
+        }
+      },
+      "commands": {
+        "title": "口述",
+        "voice": "语音命令",
+        "voiceDescription": "说“new line”或“new paragraph”换行，以“press enter”结尾即发送。仅支持英语和德语。",
+        "command": "命令模式",
+        "commandDescription": "选中文字后说“Hey Handy”加上要求。未选中时会撰写新内容。需要 Groq 密钥。"
+      },
+      "snippets": {
+        "title": "文本片段",
+        "trigger": "你说的话",
+        "text": "粘贴的内容"
+      },
+      "dictionary": {
+        "title": "词典",
+        "learn": "从修改中学习",
+        "learnDescription": "听写后立即改正名称或术语时，Handy 会将其加入自定义词汇。文本框内容仅在本机读取。"
+      }
     }
   },
   "footer": {

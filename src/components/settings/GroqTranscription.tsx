@@ -27,33 +27,32 @@ export const GroqTranscription: React.FC = React.memo(() => {
         descriptionMode="inline"
         grouped={true}
       />
-      {enabled && (
-        <SettingContainer
-          title={t("settings.groqTranscription.apiKey")}
-          description={t("settings.groqTranscription.apiKeyDescription")}
-          descriptionMode="tooltip"
-          layout="stacked"
-          grouped={true}
-        >
-          <div className="flex items-center gap-3">
-            <ApiKeyField
-              value={apiKey}
-              onBlur={(value) => updatePostProcessApiKey("groq", value.trim())}
-              disabled={isUpdating("post_process_api_key:groq")}
-              placeholder="gsk_..."
-            />
-            <button
-              type="button"
-              className="text-sm underline whitespace-nowrap cursor-pointer"
-              onClick={() =>
-                openUrl("https://console.groq.com/keys").catch(console.error)
-              }
-            >
-              {t("settings.groqTranscription.getKey")}
-            </button>
-          </div>
-        </SettingContainer>
-      )}
+      {/* Always shown: styles and Command Mode use the key too. */}
+      <SettingContainer
+        title={t("settings.groqTranscription.apiKey")}
+        description={t("settings.groqTranscription.apiKeyDescription")}
+        descriptionMode="tooltip"
+        layout="stacked"
+        grouped={true}
+      >
+        <div className="flex items-center gap-3">
+          <ApiKeyField
+            value={apiKey}
+            onBlur={(value) => updatePostProcessApiKey("groq", value.trim())}
+            disabled={isUpdating("post_process_api_key:groq")}
+            placeholder="gsk_..."
+          />
+          <button
+            type="button"
+            className="text-sm underline whitespace-nowrap cursor-pointer"
+            onClick={() =>
+              openUrl("https://console.groq.com/keys").catch(console.error)
+            }
+          >
+            {t("settings.groqTranscription.getKey")}
+          </button>
+        </div>
+      </SettingContainer>
     </>
   );
 });

@@ -19,7 +19,8 @@
     "postProcessing": "Efterbehandling",
     "history": "Historik",
     "debug": "Fejlfinding",
-    "about": "Om"
+    "about": "Om",
+    "smartDictation": "Smart diktering"
   },
   "onboarding": {
     "customModelDescription": "Ikke officielt understøttet",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automatisk",
           "pushToTalk": "Hold",
-          "toggle": "Skift"
+          "toggle": "Skift",
+          "doubleTapLock": "Dobbelttryk"
         },
         "descriptions": {
           "hold_or_toggle": "Hold nede for at optage, eller tryk kort for at slå til/fra",
           "push_to_talk": "Optager, mens du holder genvejen nede",
-          "toggle": "Tryk på genvejen for at starte optagelsen, tryk igen for at stoppe"
+          "toggle": "Tryk på genvejen for at starte optagelsen, tryk igen for at stoppe",
+          "double_tap_lock": "Hold for at optage, eller tryk to gange for at låse; ét tryk stopper"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Groq API-nøgle",
       "apiKeyDescription": "Bruges også til efterbehandling med Groq.",
       "getKey": "Få en gratis nøgle"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Lyd, sidste time",
+        "day": "Lyd, sidste 24 timer",
+        "requests": "Optagelser, sidste 24 timer",
+        "note": "Groqs gratisplan. Kun det, denne computer har sendt, tælles."
+      },
+      "style": {
+        "title": "AI-stile",
+        "label": "Omskriv dikteringer",
+        "description": "En model hos Groq pudser det sagte af: selvrettelser, lister og tone. Kræver Groq-nøglen.",
+        "instructions": "Dine instruktioner",
+        "options": {
+          "off": "Fra",
+          "clean": "Renset",
+          "email": "E-mail",
+          "chat": "Chat",
+          "prompt": "AI-prompt",
+          "notes": "Noter",
+          "custom": "Tilpasset"
+        }
+      },
+      "commands": {
+        "title": "Tale",
+        "voice": "Stemmekommandoer",
+        "voiceDescription": "Sig “new line” eller “new paragraph”, og slut med “press enter” for at sende. Kun engelsk og tysk.",
+        "command": "Kommandotilstand",
+        "commandDescription": "Markér tekst, og sig “Hey Handy” og hvad du vil. Uden markering skrives ny tekst. Kræver Groq-nøglen."
+      },
+      "snippets": {
+        "title": "Tekststumper",
+        "trigger": "Det du siger",
+        "text": "Det der indsættes"
+      },
+      "dictionary": {
+        "title": "Ordbog",
+        "learn": "Lær af rettelser",
+        "learnDescription": "Retter du et navn eller fagord lige efter diktering, føjer Handy det til egne ord. Tekstfeltet læses kun på denne computer."
+      }
     }
   },
   "footer": {
