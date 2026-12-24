@@ -19,7 +19,8 @@
     "postProcessing": "Následné zpracování",
     "history": "Historie",
     "debug": "Ladění",
-    "about": "O aplikaci"
+    "about": "O aplikaci",
+    "smartDictation": "Chytré diktování"
   },
   "onboarding": {
     "customModelDescription": "Oficiálně nepodporováno",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automaticky",
           "pushToTalk": "Podržet",
-          "toggle": "Přepínat"
+          "toggle": "Přepínat",
+          "doubleTapLock": "Dvojité klepnutí"
         },
         "descriptions": {
           "hold_or_toggle": "Podržte pro nahrávání nebo klepněte pro přepnutí",
           "push_to_talk": "Nahrává, dokud držíte zkratku",
-          "toggle": "Klepněte na zkratku pro zahájení nahrávání, klepněte znovu pro zastavení"
+          "toggle": "Klepněte na zkratku pro zahájení nahrávání, klepněte znovu pro zastavení",
+          "double_tap_lock": "Podržte pro nahrávání, nebo dvakrát klepněte pro zamknutí; jedním klepnutím ukončíte"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "API klíč Groq",
       "apiKeyDescription": "Používá se také pro následné zpracování přes Groq.",
       "getKey": "Získat bezplatný klíč"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Zvuk, poslední hodina",
+        "day": "Zvuk, posledních 24 hodin",
+        "requests": "Nahrávky, posledních 24 hodin",
+        "note": "Bezplatný tarif Groq. Počítá se jen to, co odeslal tento počítač."
+      },
+      "style": {
+        "title": "Styly AI",
+        "label": "Přepisovat diktáty",
+        "description": "Model na Groq učeše, co řeknete: opravy, seznamy a tón. Vyžaduje klíč Groq.",
+        "instructions": "Vaše pokyny",
+        "options": {
+          "off": "Vypnuto",
+          "clean": "Vyčištěný",
+          "email": "E-mail",
+          "chat": "Chat",
+          "prompt": "Prompt pro AI",
+          "notes": "Poznámky",
+          "custom": "Vlastní"
+        }
+      },
+      "commands": {
+        "title": "Mluvení",
+        "voice": "Hlasové příkazy",
+        "voiceDescription": "Řekněte „new line“ nebo „new paragraph“ a na konci „press enter“ pro odeslání. Jen anglicky a německy.",
+        "command": "Režim příkazů",
+        "commandDescription": "Označte text a řekněte „Hey Handy“ a co chcete. Bez označení napíše nový text. Vyžaduje klíč Groq."
+      },
+      "snippets": {
+        "title": "Úryvky",
+        "trigger": "Co řeknete",
+        "text": "Co se vloží"
+      },
+      "dictionary": {
+        "title": "Slovník",
+        "learn": "Učit se z oprav",
+        "learnDescription": "Když hned po diktování opravíte jméno nebo termín, Handy ho přidá mezi vlastní slova. Textové pole se čte jen na tomto počítači."
+      }
     }
   },
   "footer": {

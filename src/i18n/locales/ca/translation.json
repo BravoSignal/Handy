@@ -19,7 +19,8 @@
     "postProcessing": "Postprocessament",
     "history": "Historial",
     "debug": "Depuració",
-    "about": "Quant a"
+    "about": "Quant a",
+    "smartDictation": "Dictat intel·ligent"
   },
   "onboarding": {
     "customModelDescription": "Sense suport oficial",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automàtic",
           "pushToTalk": "Mantén premuda",
-          "toggle": "Commuta"
+          "toggle": "Commuta",
+          "doubleTapLock": "Doble toc"
         },
         "descriptions": {
           "hold_or_toggle": "Manteniu-la premuda per enregistrar o feu una pulsació breu per iniciar o aturar l'enregistrament",
           "push_to_talk": "Enregistreu mentre manteniu premuda la drecera",
-          "toggle": "Premeu la drecera per iniciar l'enregistrament i torneu-la a prémer per aturar-lo"
+          "toggle": "Premeu la drecera per iniciar l'enregistrament i torneu-la a prémer per aturar-lo",
+          "double_tap_lock": "Mantén per gravar o toca dues vegades per fixar-ho; un toc atura"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Clau API de Groq",
       "apiKeyDescription": "També s’usa per al postprocessament amb Groq.",
       "getKey": "Aconsegueix una clau gratuïta"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Àudio, darrera hora",
+        "day": "Àudio, darreres 24 hores",
+        "requests": "Gravacions, darreres 24 hores",
+        "note": "Pla gratuït de Groq. Només es compta el que ha enviat aquest ordinador."
+      },
+      "style": {
+        "title": "Estils d'IA",
+        "label": "Reescriure els dictats",
+        "description": "Un model a Groq poleix el que dius: autocorreccions, llistes i to. Cal la clau de Groq.",
+        "instructions": "Les teves instruccions",
+        "options": {
+          "off": "Desactivat",
+          "clean": "Net",
+          "email": "Correu",
+          "chat": "Xat",
+          "prompt": "Indicació d'IA",
+          "notes": "Notes",
+          "custom": "Personalitzat"
+        }
+      },
+      "commands": {
+        "title": "Parla",
+        "voice": "Ordres de veu",
+        "voiceDescription": "Digues “new line” o “new paragraph”, i acaba amb “press enter” per enviar. Només en anglès i alemany.",
+        "command": "Mode d'ordres",
+        "commandDescription": "Selecciona text i digues “Hey Handy” i què vols. Sense selecció, escriu text nou. Cal la clau de Groq."
+      },
+      "snippets": {
+        "title": "Fragments",
+        "trigger": "El que dius",
+        "text": "El que s'enganxa"
+      },
+      "dictionary": {
+        "title": "Diccionari",
+        "learn": "Aprèn de les correccions",
+        "learnDescription": "Si corregeixes un nom o terme just després de dictar, Handy l'afegeix a les paraules personalitzades. El camp de text només es llegeix en aquest ordinador."
+      }
     }
   },
   "footer": {

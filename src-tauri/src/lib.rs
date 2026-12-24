@@ -9,8 +9,10 @@ mod chinese_script;
 pub mod cli;
 mod clipboard;
 mod commands;
+mod correction_learning;
 pub mod engine_supervisor;
 mod groq_transcription;
+mod groq_usage;
 mod helpers;
 mod input;
 mod language_detection;
@@ -28,6 +30,7 @@ mod secure_input;
 mod settings;
 mod shortcut;
 mod signal_handle;
+mod smart_dictation;
 mod system_languages;
 mod transcription_coordinator;
 mod transcription_hook;
@@ -739,6 +742,13 @@ pub fn run(cli_args: CliArgs) {
             shortcut::change_mute_while_recording_setting,
             shortcut::change_append_trailing_space_setting,
             shortcut::change_groq_transcription_setting,
+            shortcut::change_dictation_style_setting,
+            shortcut::change_custom_style_instructions_setting,
+            shortcut::change_voice_commands_setting,
+            shortcut::change_command_mode_setting,
+            shortcut::change_learn_corrections_setting,
+            shortcut::update_snippets,
+            groq_usage::get_groq_usage,
             shortcut::change_lazy_stream_close_setting,
             shortcut::change_vad_enabled_setting,
             shortcut::change_long_form_chunking_setting,

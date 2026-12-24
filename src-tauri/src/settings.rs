@@ -170,6 +170,29 @@ pub enum PasteMethod {
     ExternalScript,
 }
 
+/// How an AI model rewrites a dictation before it is pasted.
+#[derive(Serialize, Deserialize, Debug, Clone, Copy, PartialEq, Eq, Type, Default)]
+#[serde(rename_all = "snake_case")]
+pub enum DictationStyle {
+    /// Paste the words as transcribed.
+    #[default]
+    Off,
+    Clean,
+    Email,
+    Chat,
+    Prompt,
+    Notes,
+    /// The user's own instructions (`custom_style_instructions`).
+    Custom,
+}
+
+/// A text pasted in place of a short spoken trigger.
+#[derive(Serialize, Deserialize, Debug, Clone, PartialEq, Eq, Type)]
+pub struct Snippet {
+    pub trigger: String,
+    pub text: String,
+}
+
 /// How the transcribe shortcut's key events drive a recording.
 #[derive(Serialize, Deserialize, Debug, Clone, Copy, PartialEq, Eq, Type, Default)]
 #[serde(rename_all = "snake_case")]
@@ -183,6 +206,9 @@ pub enum ShortcutActivation {
     /// (`hold_threshold_ms`).
     #[default]
     HoldOrToggle,
+    /// Hold to record and release to stop, or tap twice to keep recording
+    /// until the next press.
+    DoubleTapLock,
 }
 
 #[derive(Serialize, Deserialize, Debug, Clone, Copy, PartialEq, Eq, Type, Default)]
@@ -505,6 +531,22 @@ pub struct AppSettings {
     /// model. Uses the Groq key in `post_process_api_keys`.
     #[serde(default)]
     pub groq_transcription: bool,
+    /// AI rewrite of live dictations; needs the Groq key.
+    #[serde(default)]
+    pub dictation_style: DictationStyle,
+    #[serde(default)]
+    pub custom_style_instructions: String,
+    /// "New line", "new paragraph" and "press enter" while dictating.
+    #[serde(default)]
+    pub voice_commands: bool,
+    /// "Hey Handy, ..." rewrites the selected text; needs the Groq key.
+    #[serde(default)]
+    pub command_mode: bool,
+    #[serde(default)]
+    pub snippets: Vec<Snippet>,
+    /// Windows: add words the user corrects after a paste to `custom_words`.
+    #[serde(default)]
+    pub learn_corrections: bool,
     #[serde(default = "default_app_language")]
     pub app_language: String,
     #[serde(default = "default_theme")]
@@ -1057,6 +1099,12 @@ pub fn get_default_settings() -> AppSettings {
         mute_while_recording: false,
         append_trailing_space: false,
         groq_transcription: false,
+        dictation_style: DictationStyle::default(),
+        custom_style_instructions: String::new(),
+        voice_commands: false,
+        command_mode: false,
+        snippets: Vec::new(),
+        learn_corrections: false,
         app_language: default_app_language(),
         theme: default_theme(),
         experimental_enabled: false,

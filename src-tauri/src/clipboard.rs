@@ -878,6 +878,51 @@ fn should_send_auto_submit(auto_submit: bool, paste_method: PasteMethod) -> bool
     auto_submit && paste_method != PasteMethod::None
 }
 
+/// The text selected in the focused app, read by sending Copy; `None` if nothing
+/// is selected. The clipboard is put back afterwards.
+pub(crate) fn copy_selection(app_handle: &AppHandle) -> Option<String> {
+    let _paste = PASTE_LOCK.lock().unwrap_or_else(PoisonError::into_inner);
+    let clipboard = app_handle.clipboard();
+    let saved_text = clipboard.read_text().ok().filter(|t| !t.is_empty());
+    let saved_image = if saved_text.is_none() {
+        clipboard.read_image().ok().map(|image| image.to_owned())
+    } else {
+        None
+    };
+
+    // Emptied first, so what was there can't pass for a selection.
+    let selection = clipboard.clear().ok().and_then(|()| {
+        if let Err(e) = with_enigo(app_handle, |enigo| input::send_copy_ctrl_c(enigo, 100)) {
+            log::warn!("Could not copy the selection: {e}");
+        }
+        std::thread::sleep(Duration::from_millis(150));
+        clipboard.read_text().ok().filter(|t| !t.is_empty())
+    });
+
+    if let Some(text) = saved_text {
+        let _ = write_text_to_clipboard(app_handle, &text);
+    } else if let Some(image) = saved_image {
+        let _ = clipboard.write_image(&image);
+    } else {
+        let _ = clipboard.clear();
+    }
+    selection
+}
+
+/// Presses Enter for a spoken "press enter", unless auto-submit just did.
+pub(crate) fn press_enter(app_handle: &AppHandle) {
+    let settings = get_settings(app_handle);
+    if should_send_auto_submit(settings.auto_submit, settings.paste_method) {
+        return;
+    }
+    std::thread::sleep(Duration::from_millis(50));
+    if let Err(error) = with_enigo(app_handle, |enigo| {
+        send_return_key(enigo, AutoSubmitKey::Enter)
+    }) {
+        log::warn!("Could not press Enter: {error}");
+    }
+}
+
 /// What [`paste`] did with the text.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum PasteOutcome {

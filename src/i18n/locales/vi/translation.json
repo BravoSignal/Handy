@@ -19,7 +19,8 @@
     "postProcessing": "Xử lý sau",
     "history": "Lịch sử",
     "debug": "Gỡ lỗi",
-    "about": "Giới thiệu"
+    "about": "Giới thiệu",
+    "smartDictation": "Đọc chính tả thông minh"
   },
   "onboarding": {
     "customModelDescription": "Không được hỗ trợ chính thức",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Tự động",
           "pushToTalk": "Giữ",
-          "toggle": "Bật/tắt"
+          "toggle": "Bật/tắt",
+          "doubleTapLock": "Chạm hai lần"
         },
         "descriptions": {
           "hold_or_toggle": "Giữ để ghi âm hoặc nhấn nhanh để bật/tắt",
           "push_to_talk": "Ghi âm trong lúc bạn giữ phím tắt",
-          "toggle": "Nhấn phím tắt để bắt đầu ghi âm, nhấn lại để dừng"
+          "toggle": "Nhấn phím tắt để bắt đầu ghi âm, nhấn lại để dừng",
+          "double_tap_lock": "Giữ để ghi âm, hoặc chạm hai lần để khóa; chạm một lần để dừng"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Khóa API Groq",
       "apiKeyDescription": "Cũng dùng cho hậu xử lý bằng Groq.",
       "getKey": "Lấy khóa miễn phí"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Âm thanh, giờ qua",
+        "day": "Âm thanh, 24 giờ qua",
+        "requests": "Bản ghi, 24 giờ qua",
+        "note": "Gói miễn phí của Groq. Chỉ tính những gì máy này đã gửi."
+      },
+      "style": {
+        "title": "Phong cách AI",
+        "label": "Viết lại lời đọc",
+        "description": "Một mô hình trên Groq chỉnh lại lời nói: tự sửa, danh sách và giọng điệu. Cần khóa Groq.",
+        "instructions": "Chỉ dẫn của bạn",
+        "options": {
+          "off": "Tắt",
+          "clean": "Gọn gàng",
+          "email": "Email",
+          "chat": "Trò chuyện",
+          "prompt": "Lời nhắc AI",
+          "notes": "Ghi chú",
+          "custom": "Tùy chỉnh"
+        }
+      },
+      "commands": {
+        "title": "Khi nói",
+        "voice": "Lệnh giọng nói",
+        "voiceDescription": "Nói “new line” hoặc “new paragraph”, và kết thúc bằng “press enter” để gửi. Chỉ tiếng Anh và tiếng Đức.",
+        "command": "Chế độ lệnh",
+        "commandDescription": "Chọn văn bản rồi nói “Hey Handy” và yêu cầu. Nếu không chọn, sẽ viết văn bản mới. Cần khóa Groq."
+      },
+      "snippets": {
+        "title": "Đoạn mẫu",
+        "trigger": "Bạn nói",
+        "text": "Nội dung được dán"
+      },
+      "dictionary": {
+        "title": "Từ điển",
+        "learn": "Học từ chỗ sửa",
+        "learnDescription": "Nếu bạn sửa tên hoặc thuật ngữ ngay sau khi đọc, Handy thêm vào từ tùy chỉnh. Ô văn bản chỉ được đọc trên máy này."
+      }
     }
   },
   "footer": {

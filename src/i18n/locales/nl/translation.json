@@ -19,7 +19,8 @@
     "postProcessing": "Naverwerking",
     "history": "Geschiedenis",
     "debug": "Probleemoplossing",
-    "about": "Over Handy"
+    "about": "Over Handy",
+    "smartDictation": "Slim dicteren"
   },
   "onboarding": {
     "customModelDescription": "Niet officieel ondersteund",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automatisch",
           "pushToTalk": "Vasthouden",
-          "toggle": "Schakelen"
+          "toggle": "Schakelen",
+          "doubleTapLock": "Dubbeltik"
         },
         "descriptions": {
           "hold_or_toggle": "Houd ingedrukt om op te nemen of tik om te schakelen",
           "push_to_talk": "Neemt op zolang je de sneltoets ingedrukt houdt",
-          "toggle": "Tik op de sneltoets om de opname te starten, tik opnieuw om te stoppen"
+          "toggle": "Tik op de sneltoets om de opname te starten, tik opnieuw om te stoppen",
+          "double_tap_lock": "Houd vast om op te nemen, of tik twee keer om te vergrendelen; één tik stopt"
         }
       }
     },
@@ -908,6 +911,46 @@
       "apiKey": "Groq API-sleutel",
       "apiKeyDescription": "Wordt ook gebruikt voor nabewerking met Groq.",
       "getKey": "Gratis sleutel ophalen"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Audio, afgelopen uur",
+        "day": "Audio, afgelopen 24 uur",
+        "requests": "Opnames, afgelopen 24 uur",
+        "note": "Het gratis abonnement van Groq. Alleen wat deze computer verstuurde telt."
+      },
+      "style": {
+        "title": "AI-stijlen",
+        "label": "Dictaten herschrijven",
+        "description": "Een model bij Groq werkt je woorden bij: zelfcorrecties, lijsten en toon. Vereist de Groq-sleutel.",
+        "instructions": "Jouw instructies",
+        "options": {
+          "off": "Uit",
+          "clean": "Opgeschoond",
+          "email": "E-mail",
+          "chat": "Chat",
+          "prompt": "AI-prompt",
+          "notes": "Notities",
+          "custom": "Aangepast"
+        }
+      },
+      "commands": {
+        "title": "Spreken",
+        "voice": "Spraakopdrachten",
+        "voiceDescription": "Zeg “new line” of “new paragraph” en eindig met “press enter” om te verzenden. Alleen Engels en Duits.",
+        "command": "Opdrachtmodus",
+        "commandDescription": "Selecteer tekst en zeg “Hey Handy” en wat je wilt. Zonder selectie wordt nieuwe tekst geschreven. Vereist de Groq-sleutel."
+      },
+      "snippets": {
+        "title": "Fragmenten",
+        "trigger": "Wat je zegt",
+        "text": "Wat wordt geplakt"
+      },
+      "dictionary": {
+        "title": "Woordenboek",
+        "learn": "Leren van correcties",
+        "learnDescription": "Verbeter je direct na het dicteren een naam of term, dan voegt Handy die toe aan de eigen woorden. Het tekstveld wordt alleen op deze computer gelezen."
+      }
     }
   },
   "footer": {

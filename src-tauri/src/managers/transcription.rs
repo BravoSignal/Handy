@@ -1020,6 +1020,7 @@ impl TranscriptionManager {
             &options,
         )
         .await?;
+        crate::groq_usage::record(&self.app_handle, samples.len() as f64 / 16_000.0);
 
         let output_language = resolve_output_language_evidence(
             &settings,
