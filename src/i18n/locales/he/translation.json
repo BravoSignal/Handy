@@ -19,7 +19,8 @@
     "postProcessing": "עיבוד משלים",
     "history": "היסטוריה",
     "debug": "ניפוי שגיאות",
-    "about": "אודות"
+    "about": "אודות",
+    "smartDictation": "הכתבה חכמה"
   },
   "onboarding": {
     "customModelDescription": "לא נתמך באופן רשמי",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "אוטומטי",
           "pushToTalk": "לחיצה ארוכה",
-          "toggle": "החלפת מצב"
+          "toggle": "החלפת מצב",
+          "doubleTapLock": "הקשה כפולה"
         },
         "descriptions": {
           "hold_or_toggle": "לחצו לחיצה ארוכה כדי להקליט או הקישו כדי להחליף מצב",
           "push_to_talk": "מקליט כל עוד קיצור הדרך לחוץ",
-          "toggle": "הקישו על קיצור הדרך כדי להתחיל להקליט, והקישו שוב כדי לעצור"
+          "toggle": "הקישו על קיצור הדרך כדי להתחיל להקליט, והקישו שוב כדי לעצור",
+          "double_tap_lock": "החזיקו להקלטה, או הקישו פעמיים לנעילה; הקשה אחת עוצרת"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "הסקה מהירה לביצועים גבוהים עבור מודל זיהוי הדיבור Whisper של OpenAI",
           "details": "Handy משתמש ב-ggml לתמלול מהיר ומקומי. תודה לעבודה המדהימה של Georgi Gerganov וכל התורמים."
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "תמלול בענן",
+      "label": "תמלול באמצעות Groq",
+      "description": "שולח את ההקלטה ל-Whisper של Groq במקום להשתמש במודל המקומי. חינם עם מפתח מחשבון ללא חיוב; יש מגבלות.",
+      "apiKey": "מפתח API של Groq",
+      "apiKeyDescription": "משמש גם לעיבוד לאחר התמלול עם Groq.",
+      "getKey": "קבלת מפתח חינם"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "שמע, השעה האחרונה",
+        "day": "שמע, 24 השעות האחרונות",
+        "requests": "הקלטות, 24 השעות האחרונות",
+        "note": "התוכנית החינמית של Groq. נספר רק מה שנשלח מהמחשב הזה."
+      },
+      "style": {
+        "title": "סגנונות AI",
+        "label": "שכתוב הכתבות",
+        "description": "מודל ב-Groq מסדר את הדברים: תיקונים עצמיים, רשימות וטון. נדרש מפתח Groq.",
+        "instructions": "ההוראות שלך",
+        "options": {
+          "off": "כבוי",
+          "clean": "נקי",
+          "email": "דוא״ל",
+          "chat": "צ׳אט",
+          "prompt": "הנחיה ל-AI",
+          "notes": "הערות",
+          "custom": "מותאם אישית"
+        }
+      },
+      "commands": {
+        "title": "דיבור",
+        "voice": "פקודות קוליות",
+        "voiceDescription": "אמרו “new line” או “new paragraph”, וסיימו ב-“press enter” לשליחה. באנגלית ובגרמנית בלבד.",
+        "command": "מצב פקודה",
+        "commandDescription": "סמנו טקסט ואמרו “Hey Handy” ואת הבקשה. ללא סימון ייכתב טקסט חדש. נדרש מפתח Groq."
+      },
+      "snippets": {
+        "title": "קטעים",
+        "trigger": "מה שאומרים",
+        "text": "מה שמודבק"
+      },
+      "dictionary": {
+        "title": "מילון",
+        "learn": "למידה מתיקונים",
+        "learnDescription": "אם תתקנו שם או מונח מיד לאחר ההכתבה, Handy יוסיף אותו למילים המותאמות. שדה הטקסט נקרא במחשב הזה בלבד."
       }
     }
   },

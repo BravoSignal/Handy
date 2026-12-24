@@ -19,7 +19,8 @@
     "postProcessing": "Pascaproses",
     "history": "Riwayat",
     "debug": "Debug",
-    "about": "Tentang"
+    "about": "Tentang",
+    "smartDictation": "Dikte Pintar"
   },
   "onboarding": {
     "customModelDescription": "Tidak didukung secara resmi",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Otomatis",
           "pushToTalk": "Tahan",
-          "toggle": "Tekan"
+          "toggle": "Tekan",
+          "doubleTapLock": "Ketuk dua kali"
         },
         "descriptions": {
           "hold_or_toggle": "Tahan untuk merekam atau tekan untuk mulai/berhenti",
           "push_to_talk": "Merekam selama Anda menahan pintasan",
-          "toggle": "Ketuk pintasan untuk mulai merekam, lalu ketuk lagi untuk berhenti"
+          "toggle": "Ketuk pintasan untuk mulai merekam, lalu ketuk lagi untuk berhenti",
+          "double_tap_lock": "Tahan untuk merekam, atau ketuk dua kali untuk mengunci; satu ketukan berhenti"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "Pustaka tensor berkinerja tinggi untuk inferensi pembelajaran mesin di perangkat",
           "details": "Fitur ucapan-ke-teks lokal Handy dibangun menggunakan transcribe.cpp dan ggml. Terima kasih kepada Georgi Gerganov dan para kontributor atas karya luar biasa mereka."
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "Transkripsi Cloud",
+      "label": "Transkripsikan dengan Groq",
+      "description": "Mengirim rekaman Anda ke Whisper milik Groq alih-alih memakai model lokal. Gratis dengan kunci dari akun tanpa penagihan; ada batasan.",
+      "apiKey": "Kunci API Groq",
+      "apiKeyDescription": "Juga dipakai untuk pascapemrosesan dengan Groq.",
+      "getKey": "Dapatkan kunci gratis"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Audio, satu jam terakhir",
+        "day": "Audio, 24 jam terakhir",
+        "requests": "Rekaman, 24 jam terakhir",
+        "note": "Paket gratis Groq. Hanya kiriman dari komputer ini yang dihitung."
+      },
+      "style": {
+        "title": "Gaya AI",
+        "label": "Tulis ulang dikte",
+        "description": "Model di Groq merapikan ucapan Anda: ralat, daftar, dan nada. Memerlukan kunci Groq.",
+        "instructions": "Instruksi Anda",
+        "options": {
+          "off": "Mati",
+          "clean": "Rapi",
+          "email": "Email",
+          "chat": "Obrolan",
+          "prompt": "Prompt AI",
+          "notes": "Catatan",
+          "custom": "Khusus"
+        }
+      },
+      "commands": {
+        "title": "Berbicara",
+        "voice": "Perintah suara",
+        "voiceDescription": "Ucapkan “new line” atau “new paragraph”, dan akhiri dengan “press enter” untuk mengirim. Hanya Inggris dan Jerman.",
+        "command": "Mode Perintah",
+        "commandDescription": "Pilih teks lalu ucapkan “Hey Handy” dan permintaan Anda. Tanpa pilihan, teks baru ditulis. Memerlukan kunci Groq."
+      },
+      "snippets": {
+        "title": "Cuplikan",
+        "trigger": "Yang Anda ucapkan",
+        "text": "Yang ditempel"
+      },
+      "dictionary": {
+        "title": "Kamus",
+        "learn": "Belajar dari koreksi",
+        "learnDescription": "Jika Anda membetulkan nama atau istilah tepat setelah mendikte, Handy menambahkannya ke kata khusus. Kolom teks hanya dibaca di komputer ini."
       }
     }
   },

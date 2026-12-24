@@ -19,7 +19,8 @@
     "postProcessing": "Son İşlem",
     "history": "Geçmiş",
     "debug": "Hata Ayıklama",
-    "about": "Hakkında"
+    "about": "Hakkında",
+    "smartDictation": "Akıllı Dikte"
   },
   "onboarding": {
     "customModelDescription": "Resmi olarak desteklenmiyor",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Otomatik",
           "pushToTalk": "Basılı tut",
-          "toggle": "Aç/Kapat"
+          "toggle": "Aç/Kapat",
+          "doubleTapLock": "Çift dokunma"
         },
         "descriptions": {
           "hold_or_toggle": "Kaydetmek için basılı tutun veya açıp kapatmak için dokunun",
           "push_to_talk": "Kısayolu basılı tuttuğunuz sürece kaydeder",
-          "toggle": "Kaydı başlatmak için kısayola dokunun, durdurmak için tekrar dokunun"
+          "toggle": "Kaydı başlatmak için kısayola dokunun, durdurmak için tekrar dokunun",
+          "double_tap_lock": "Kaydetmek için basılı tutun ya da kilitlemek için iki kez dokunun; tek dokunuş durdurur"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "Cihaz üzerinde makine öğrenmesi çıkarımı için yüksek performanslı tensör kütüphanesi",
           "details": "Handy'nin yerel konuşmadan metne dönüştürme özelliği transcribe.cpp ve ggml üzerine kuruludur. Georgi Gerganov'a ve katkıda bulunanlara harika çalışmaları için teşekkür ederiz."
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "Bulut transkripsiyonu",
+      "label": "Groq ile yazıya dök",
+      "description": "Yerel model yerine kaydınızı Groq’un Whisper hizmetine gönderir. Faturalandırmasız bir hesabın anahtarıyla ücretsizdir; sınırlar geçerlidir.",
+      "apiKey": "Groq API anahtarı",
+      "apiKeyDescription": "Groq ile son işleme için de kullanılır.",
+      "getKey": "Ücretsiz anahtar al"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Ses, son bir saat",
+        "day": "Ses, son 24 saat",
+        "requests": "Kayıtlar, son 24 saat",
+        "note": "Groq'un ücretsiz planı. Yalnızca bu bilgisayarın gönderdikleri sayılır."
+      },
+      "style": {
+        "title": "Yapay zekâ stilleri",
+        "label": "Dikteleri yeniden yaz",
+        "description": "Groq'taki bir model söylediklerinizi düzeltir: kendi düzeltmeleriniz, listeler ve üslup. Groq anahtarı gerekir.",
+        "instructions": "Talimatlarınız",
+        "options": {
+          "off": "Kapalı",
+          "clean": "Temiz",
+          "email": "E-posta",
+          "chat": "Sohbet",
+          "prompt": "Yapay zekâ istemi",
+          "notes": "Notlar",
+          "custom": "Özel"
+        }
+      },
+      "commands": {
+        "title": "Konuşma",
+        "voice": "Sesli komutlar",
+        "voiceDescription": "“new line” veya “new paragraph” deyin, göndermek için “press enter” ile bitirin. Yalnızca İngilizce ve Almanca.",
+        "command": "Komut modu",
+        "commandDescription": "Metni seçip “Hey Handy” ve isteğinizi söyleyin. Seçim yoksa yeni metin yazar. Groq anahtarı gerekir."
+      },
+      "snippets": {
+        "title": "Metin parçaları",
+        "trigger": "Söylediğiniz",
+        "text": "Yapıştırılan"
+      },
+      "dictionary": {
+        "title": "Sözlük",
+        "learn": "Düzeltmelerden öğren",
+        "learnDescription": "Dikteden hemen sonra bir ad veya terimi düzeltirseniz Handy onu özel sözcüklere ekler. Metin alanı yalnızca bu bilgisayarda okunur."
       }
     }
   },

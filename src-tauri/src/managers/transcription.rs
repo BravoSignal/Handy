@@ -990,6 +990,54 @@ impl TranscriptionManager {
         self.complete(started, samples, live)
     }
 
+    /// Transcribe a finished recording with Groq instead of a local model.
+    /// The text gets the same cleanup as a local result.
+    pub async fn transcribe_with_groq(&self, samples: &[f32]) -> Result<Transcription> {
+        let settings = get_settings(&self.app_handle);
+        let api_key = settings
+            .post_process_api_keys
+            .get("groq")
+            .cloned()
+            .unwrap_or_default();
+        // A hint only when it's unambiguous; otherwise Whisper detects.
+        let language = match settings.spoken_languages.as_slice() {
+            _ if settings.selected_language != "auto" => Some(settings.selected_language.clone()),
+            [only] => Some(only.clone()),
+            _ => None,
+        }
+        // Whisper takes bare codes: "zh", not "zh-Hans".
+        .and_then(|code| code.split('-').next().map(str::to_string));
+        let options = crate::groq_transcription::Options {
+            language: language.clone(),
+            translate_to_english: settings.translate_to_english,
+            custom_words: settings.custom_words.clone(),
+        };
+
+        let raw = crate::groq_transcription::transcribe(
+            crate::groq_transcription::BASE_URL,
+            &api_key,
+            samples,
+            &options,
+        )
+        .await?;
+        crate::groq_usage::record(&self.app_handle, samples.len() as f64 / 16_000.0);
+
+        let output_language = resolve_output_language_evidence(
+            &settings,
+            language.as_deref(),
+            false,
+            &[],
+            settings.translate_to_english,
+        );
+        // Custom words were only a prompt hint, so still correct them.
+        let text = post_process_transcription_text(raw, &settings, false, &output_language, &[]);
+
+        Ok(Transcription {
+            text,
+            language: None,
+        })
+    }
+
     /// The final text of one transcription, from its live result or else a
     /// batch run of `audio`. Every transcription finishes here.
     fn complete(

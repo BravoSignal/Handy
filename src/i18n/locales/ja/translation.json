@@ -19,7 +19,8 @@
     "postProcessing": "後処理",
     "history": "履歴",
     "debug": "デバッグ",
-    "about": "概要"
+    "about": "概要",
+    "smartDictation": "スマート音声入力"
   },
   "onboarding": {
     "customModelDescription": "公式サポート対象外",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "自動",
           "pushToTalk": "長押し",
-          "toggle": "切り替え"
+          "toggle": "切り替え",
+          "doubleTapLock": "ダブルタップ"
         },
         "descriptions": {
           "hold_or_toggle": "長押しで録音、タップで切り替え",
           "push_to_talk": "ショートカットを押している間だけ録音します",
-          "toggle": "ショートカットをタップすると録音を開始し、もう一度タップすると停止します"
+          "toggle": "ショートカットをタップすると録音を開始し、もう一度タップすると停止します",
+          "double_tap_lock": "長押しで録音、2回タップで固定し、1回タップで停止"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "オンデバイス機械学習推論のための高性能テンソルライブラリ",
           "details": "Handy のローカルの音声からテキストへの文字起こしは transcribe.cpp と ggml を基盤としています。Georgi Gerganov 氏と貢献者の皆様の素晴らしい仕事に感謝します。"
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "クラウド文字起こし",
+      "label": "Groq で文字起こし",
+      "description": "ローカルモデルの代わりに、録音を Groq の Whisper に送信します。請求設定のないアカウントのキーなら無料です（利用上限あり）。",
+      "apiKey": "Groq API キー",
+      "apiKeyDescription": "Groq での後処理にも使用します。",
+      "getKey": "無料キーを取得"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "音声（直近1時間）",
+        "day": "音声（直近24時間）",
+        "requests": "録音数（直近24時間）",
+        "note": "Groqの無料プランです。このコンピューターから送った分のみ数えます。"
+      },
+      "style": {
+        "title": "AIスタイル",
+        "label": "音声入力を書き直す",
+        "description": "Groqのモデルが言い直し・箇条書き・口調を整えます。Groqキーが必要です。",
+        "instructions": "指示内容",
+        "options": {
+          "off": "オフ",
+          "clean": "整文",
+          "email": "メール",
+          "chat": "チャット",
+          "prompt": "AIプロンプト",
+          "notes": "メモ",
+          "custom": "カスタム"
+        }
+      },
+      "commands": {
+        "title": "話し方",
+        "voice": "音声コマンド",
+        "voiceDescription": "「new line」「new paragraph」で改行、最後に「press enter」で送信します。英語とドイツ語のみ。",
+        "command": "コマンドモード",
+        "commandDescription": "テキストを選択して「Hey Handy」に続けて依頼を話します。未選択なら新しく書きます。Groqキーが必要です。"
+      },
+      "snippets": {
+        "title": "スニペット",
+        "trigger": "話す言葉",
+        "text": "貼り付ける内容"
+      },
+      "dictionary": {
+        "title": "辞書",
+        "learn": "修正から学習",
+        "learnDescription": "入力直後に名前や用語を直すと、カスタム単語に追加します。テキスト欄はこのコンピューター内でのみ読み取ります。"
       }
     }
   },

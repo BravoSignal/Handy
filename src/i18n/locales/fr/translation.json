@@ -19,7 +19,8 @@
     "postProcessing": "Post-traitement",
     "history": "Historique",
     "debug": "Débogage",
-    "about": "À propos"
+    "about": "À propos",
+    "smartDictation": "Dictée intelligente"
   },
   "onboarding": {
     "customModelDescription": "Non officiellement pris en charge",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Auto",
           "pushToTalk": "Maintenir",
-          "toggle": "Basculer"
+          "toggle": "Basculer",
+          "doubleTapLock": "Double appui"
         },
         "descriptions": {
           "hold_or_toggle": "Maintenez pour enregistrer ou appuyez brièvement pour basculer",
           "push_to_talk": "Enregistre tant que le raccourci est maintenu",
-          "toggle": "Appuyez sur le raccourci pour démarrer l'enregistrement, appuyez à nouveau pour arrêter"
+          "toggle": "Appuyez sur le raccourci pour démarrer l'enregistrement, appuyez à nouveau pour arrêter",
+          "double_tap_lock": "Maintenir pour enregistrer, ou appuyer deux fois pour verrouiller ; un appui arrête"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "Inférence haute performance du modèle de reconnaissance vocale automatique Whisper d'OpenAI",
           "details": "Handy utilise ggml pour un traitement rapide et local de la parole en texte. Merci au travail incroyable de Georgi Gerganov et des contributeurs."
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "Transcription dans le cloud",
+      "label": "Transcrire avec Groq",
+      "description": "Envoie votre enregistrement à Whisper chez Groq au lieu d’utiliser le modèle local. Gratuit avec une clé d’un compte sans facturation ; des limites s’appliquent.",
+      "apiKey": "Clé API Groq",
+      "apiKeyDescription": "Sert aussi au post-traitement avec Groq.",
+      "getKey": "Obtenir une clé gratuite"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Audio, dernière heure",
+        "day": "Audio, dernières 24 heures",
+        "requests": "Enregistrements, dernières 24 heures",
+        "note": "Offre gratuite de Groq. Seuls les envois de cet ordinateur sont comptés."
+      },
+      "style": {
+        "title": "Styles IA",
+        "label": "Réécrire les dictées",
+        "description": "Un modèle chez Groq met au propre vos paroles : autocorrections, listes et ton. Nécessite la clé Groq.",
+        "instructions": "Vos instructions",
+        "options": {
+          "off": "Désactivé",
+          "clean": "Épuré",
+          "email": "E-mail",
+          "chat": "Messagerie",
+          "prompt": "Prompt IA",
+          "notes": "Notes",
+          "custom": "Personnalisé"
+        }
+      },
+      "commands": {
+        "title": "À l'oral",
+        "voice": "Commandes vocales",
+        "voiceDescription": "Dites « new line » ou « new paragraph », et terminez par « press enter » pour envoyer. Anglais et allemand uniquement.",
+        "command": "Mode commande",
+        "commandDescription": "Sélectionnez du texte puis dites « Hey Handy » et votre demande. Sans sélection, un nouveau texte est écrit. Nécessite la clé Groq."
+      },
+      "snippets": {
+        "title": "Extraits",
+        "trigger": "Ce que vous dites",
+        "text": "Ce qui est collé"
+      },
+      "dictionary": {
+        "title": "Dictionnaire",
+        "learn": "Apprendre des corrections",
+        "learnDescription": "Si vous corrigez un nom ou un terme juste après la dictée, Handy l'ajoute aux mots personnalisés. Le champ de texte n'est lu que sur cet ordinateur."
       }
     }
   },

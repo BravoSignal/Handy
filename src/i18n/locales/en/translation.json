@@ -19,7 +19,8 @@
     "postProcessing": "Post Process",
     "history": "History",
     "debug": "Debug",
-    "about": "About"
+    "about": "About",
+    "smartDictation": "Smart Dictation"
   },
   "onboarding": {
     "customModelDescription": "Not officially supported",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Auto",
           "pushToTalk": "Hold",
-          "toggle": "Toggle"
+          "toggle": "Toggle",
+          "doubleTapLock": "Double Tap"
         },
         "descriptions": {
           "hold_or_toggle": "Hold to record or tap to toggle",
           "push_to_talk": "Records while you hold the shortcut",
-          "toggle": "Tap the shortcut to start recording, tap again to stop"
+          "toggle": "Tap the shortcut to start recording, tap again to stop",
+          "double_tap_lock": "Hold to record, or tap twice to keep recording; tap once to stop"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "High-performance tensor library for on-device machine learning inference",
           "details": "Handy's local speech-to-text is built on transcribe.cpp and ggml. Thanks to the amazing work by Georgi Gerganov and contributors."
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "Cloud Transcription",
+      "label": "Transcribe with Groq",
+      "description": "Sends your recording to Groq’s Whisper instead of using the local model. Free with a key from an account without billing; limits apply.",
+      "apiKey": "Groq API Key",
+      "apiKeyDescription": "Also used for post-processing with Groq.",
+      "getKey": "Get a free key"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Audio, last hour",
+        "day": "Audio, last 24 hours",
+        "requests": "Recordings, last 24 hours",
+        "note": "Groq's free plan. Only what this computer sent is counted."
+      },
+      "style": {
+        "title": "AI Styles",
+        "label": "Rewrite dictations",
+        "description": "A model on Groq tidies what you say: self-corrections, lists and tone. Needs the Groq key.",
+        "instructions": "Your instructions",
+        "options": {
+          "off": "Off",
+          "clean": "Clean",
+          "email": "Email",
+          "chat": "Chat",
+          "prompt": "AI prompt",
+          "notes": "Notes",
+          "custom": "Custom"
+        }
+      },
+      "commands": {
+        "title": "Speaking",
+        "voice": "Voice commands",
+        "voiceDescription": "Say “new line” or “new paragraph”, and end with “press enter” to send. English and German.",
+        "command": "Command Mode",
+        "commandDescription": "Select text, then say “Hey Handy, make this more formal”. With nothing selected, it writes new text. Needs the Groq key."
+      },
+      "snippets": {
+        "title": "Snippets",
+        "trigger": "What you say",
+        "text": "What gets pasted"
+      },
+      "dictionary": {
+        "title": "Dictionary",
+        "learn": "Learn from corrections",
+        "learnDescription": "If you fix a name or term right after dictating, Handy adds it to Custom Words. The text field is read on this computer only."
       }
     }
   },

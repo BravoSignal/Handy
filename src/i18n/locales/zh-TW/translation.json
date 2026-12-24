@@ -19,7 +19,8 @@
     "postProcessing": "後處理",
     "history": "歷史紀錄",
     "debug": "偵錯",
-    "about": "關於"
+    "about": "關於",
+    "smartDictation": "智慧聽寫"
   },
   "onboarding": {
     "customModelDescription": "官方不支援",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "自動",
           "pushToTalk": "按住",
-          "toggle": "切換"
+          "toggle": "切換",
+          "doubleTapLock": "點兩下"
         },
         "descriptions": {
           "hold_or_toggle": "按住錄音，或輕按切換",
           "push_to_talk": "按住快捷鍵期間錄音",
-          "toggle": "輕按快捷鍵開始錄音，再次輕按停止"
+          "toggle": "輕按快捷鍵開始錄音，再次輕按停止",
+          "double_tap_lock": "按住錄音，或連按兩次鎖定錄音，再按一次停止"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "針對 OpenAI Whisper 自動語音辨識模型的高效能推理引擎",
           "details": "Handy 使用 ggml 進行快速的本機語音轉文字處理。感謝 Georgi Gerganov 和貢獻者們的傑出工作"
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "雲端轉錄",
+      "label": "使用 Groq 轉錄",
+      "description": "將錄音傳送到 Groq 的 Whisper，而不使用本機模型。使用未設定付款方式帳戶的金鑰即可免費，有用量限制。",
+      "apiKey": "Groq API 金鑰",
+      "apiKeyDescription": "也用於透過 Groq 進行後處理。",
+      "getKey": "取得免費金鑰"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "音訊（最近 1 小時）",
+        "day": "音訊（最近 24 小時）",
+        "requests": "錄音次數（最近 24 小時）",
+        "note": "Groq 免費方案。僅統計本機傳送的內容。"
+      },
+      "style": {
+        "title": "AI 風格",
+        "label": "改寫聽寫內容",
+        "description": "由 Groq 上的模型整理口述內容：改口、清單與語氣。需要 Groq 金鑰。",
+        "instructions": "你的指示",
+        "options": {
+          "off": "關閉",
+          "clean": "整理",
+          "email": "電子郵件",
+          "chat": "聊天",
+          "prompt": "AI 提示詞",
+          "notes": "筆記",
+          "custom": "自訂"
+        }
+      },
+      "commands": {
+        "title": "口述",
+        "voice": "語音指令",
+        "voiceDescription": "說「new line」或「new paragraph」換行，以「press enter」結尾即送出。僅支援英文與德文。",
+        "command": "指令模式",
+        "commandDescription": "選取文字後說「Hey Handy」加上要求。未選取時會撰寫新內容。需要 Groq 金鑰。"
+      },
+      "snippets": {
+        "title": "文字片段",
+        "trigger": "你說的話",
+        "text": "貼上的內容"
+      },
+      "dictionary": {
+        "title": "詞典",
+        "learn": "從修改中學習",
+        "learnDescription": "聽寫後立即改正名稱或術語時，Handy 會加入自訂詞彙。文字欄位僅在本機讀取。"
       }
     }
   },

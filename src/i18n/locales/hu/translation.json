@@ -19,7 +19,8 @@
     "postProcessing": "Utófeldolgozás",
     "history": "Előzmények",
     "debug": "Hibakeresés",
-    "about": "Névjegy"
+    "about": "Névjegy",
+    "smartDictation": "Okos diktálás"
   },
   "onboarding": {
     "customModelDescription": "Hivatalosan nem támogatott",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automatikus",
           "pushToTalk": "Nyomva tartás",
-          "toggle": "Koppintás"
+          "toggle": "Koppintás",
+          "doubleTapLock": "Dupla koppintás"
         },
         "descriptions": {
           "hold_or_toggle": "Tartsd nyomva a felvételhez, vagy koppints az indításhoz és a leállításhoz",
           "push_to_talk": "Addig rögzít, amíg nyomva tartod a billentyűparancsot",
-          "toggle": "Koppints a billentyűparancsra a felvétel indításához, és újra a leállításához"
+          "toggle": "Koppints a billentyűparancsra a felvétel indításához, és újra a leállításához",
+          "double_tap_lock": "Tartsa lenyomva a felvételhez, vagy koppintson kétszer a rögzítéshez; egy koppintás leállítja"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "Nagy teljesítményű tenzorkönyvtár gépi tanulási modellek eszközön történő futtatásához",
           "details": "A Handy helyi beszédfelismerése a transcribe.cpp-re és a ggml-re épül. Köszönet Georgi Gerganov és a közreműködők csodálatos munkájáért."
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "Felhőalapú átírás",
+      "label": "Átírás Groq segítségével",
+      "description": "A felvételt a Groq Whisper szolgáltatásának küldi a helyi modell helyett. Ingyenes számlázás nélküli fiók kulcsával; korlátok érvényesek.",
+      "apiKey": "Groq API-kulcs",
+      "apiKeyDescription": "A Groq utófeldolgozáshoz is ezt használja.",
+      "getKey": "Ingyenes kulcs igénylése"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Hang, elmúlt óra",
+        "day": "Hang, elmúlt 24 óra",
+        "requests": "Felvételek, elmúlt 24 óra",
+        "note": "A Groq ingyenes csomagja. Csak az erről a gépről küldött adat számít."
+      },
+      "style": {
+        "title": "MI-stílusok",
+        "label": "Diktálások átírása",
+        "description": "A Groq egyik modellje rendbe teszi a mondottakat: önjavítások, listák, hangnem. Groq-kulcs szükséges.",
+        "instructions": "Saját utasítások",
+        "options": {
+          "off": "Ki",
+          "clean": "Letisztult",
+          "email": "E-mail",
+          "chat": "Csevegés",
+          "prompt": "MI-prompt",
+          "notes": "Jegyzetek",
+          "custom": "Egyéni"
+        }
+      },
+      "commands": {
+        "title": "Beszéd",
+        "voice": "Hangparancsok",
+        "voiceDescription": "Mondja: „new line” vagy „new paragraph”, a végén „press enter” a küldéshez. Csak angolul és németül.",
+        "command": "Parancsmód",
+        "commandDescription": "Jelöljön ki szöveget, majd mondja: „Hey Handy”, és a kérését. Kijelölés nélkül új szöveget ír. Groq-kulcs szükséges."
+      },
+      "snippets": {
+        "title": "Szövegrészletek",
+        "trigger": "Amit mond",
+        "text": "Amit beilleszt"
+      },
+      "dictionary": {
+        "title": "Szótár",
+        "learn": "Tanulás a javításokból",
+        "learnDescription": "Ha diktálás után rögtön kijavít egy nevet vagy szakszót, a Handy felveszi az egyéni szavak közé. A szövegmezőt csak ezen a gépen olvassa."
       }
     }
   },

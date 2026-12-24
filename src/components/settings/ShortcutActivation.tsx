@@ -31,6 +31,13 @@ export const ShortcutActivationSetting: React.FC<ShortcutActivationProps> =
         ),
       },
       {
+        value: "double_tap_lock",
+        label: t("settings.general.shortcutActivation.options.doubleTapLock"),
+        description: t(
+          "settings.general.shortcutActivation.descriptions.double_tap_lock",
+        ),
+      },
+      {
         value: "toggle",
         label: t("settings.general.shortcutActivation.options.toggle"),
         description: t(

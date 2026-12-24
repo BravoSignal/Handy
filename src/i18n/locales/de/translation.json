@@ -19,7 +19,8 @@
     "postProcessing": "Nachbearbeitung",
     "history": "Verlauf",
     "debug": "Debug",
-    "about": "Info"
+    "about": "Info",
+    "smartDictation": "Diktierhilfen"
   },
   "onboarding": {
     "customModelDescription": "Nicht offiziell unterstützt",
@@ -382,12 +383,14 @@
         "options": {
           "holdOrToggle": "Automatisch",
           "pushToTalk": "Halten",
-          "toggle": "Umschalten"
+          "toggle": "Umschalten",
+          "doubleTapLock": "Doppeltippen"
         },
         "descriptions": {
           "hold_or_toggle": "Gedrückt halten zum Aufnehmen oder antippen zum Umschalten",
           "push_to_talk": "Nimmt auf, solange die Tastenkombination gedrückt bleibt",
-          "toggle": "Tastenkombination antippen, um die Aufnahme zu starten, erneut antippen zum Stoppen"
+          "toggle": "Tastenkombination antippen, um die Aufnahme zu starten, erneut antippen zum Stoppen",
+          "double_tap_lock": "Zum Aufnehmen halten oder zweimal antippen zum Sperren; einmal tippen beendet"
         }
       }
     },
@@ -899,6 +902,54 @@
           "description": "Hochleistungs-Inferenz des Whisper-Spracherkennungsmodells von OpenAI",
           "details": "Handy verwendet ggml für schnelle, lokale Sprach-zu-Text-Verarbeitung. Dank an Georgi Gerganov und die Mitwirkenden für ihre großartige Arbeit."
         }
+      }
+    },
+    "groqTranscription": {
+      "title": "Cloud-Transkription",
+      "label": "Mit Groq transkribieren",
+      "description": "Sendet deine Aufnahme an Whisper bei Groq, statt das lokale Modell zu nutzen. Kostenlos mit einem Schlüssel aus einem Konto ohne Zahlungsdaten; es gelten Limits.",
+      "apiKey": "Groq-API-Schlüssel",
+      "apiKeyDescription": "Wird auch für die Nachbearbeitung mit Groq verwendet.",
+      "getKey": "Kostenlosen Schlüssel holen"
+    },
+    "smartDictation": {
+      "usage": {
+        "hour": "Audio, letzte Stunde",
+        "day": "Audio, letzte 24 Stunden",
+        "requests": "Aufnahmen, letzte 24 Stunden",
+        "note": "Gratis-Kontingent von Groq. Gezählt wird nur, was dieser Computer gesendet hat."
+      },
+      "style": {
+        "title": "KI-Stile",
+        "label": "Diktate überarbeiten",
+        "description": "Ein Modell bei Groq bereinigt das Gesagte: Selbstkorrekturen, Listen und Tonfall. Benötigt den Groq-Schlüssel.",
+        "instructions": "Deine Anweisungen",
+        "options": {
+          "off": "Aus",
+          "clean": "Bereinigt",
+          "email": "E-Mail",
+          "chat": "Chat",
+          "prompt": "KI-Prompt",
+          "notes": "Notizen",
+          "custom": "Eigener"
+        }
+      },
+      "commands": {
+        "title": "Sprechen",
+        "voice": "Sprachbefehle",
+        "voiceDescription": "Sage „neue Zeile“ oder „neuer Absatz“, und am Ende „Enter drücken“ zum Absenden. Deutsch und Englisch.",
+        "command": "Befehlsmodus",
+        "commandDescription": "Text markieren und sagen: „Hey Handy, mach das förmlicher“. Ohne Markierung wird neuer Text geschrieben. Benötigt den Groq-Schlüssel."
+      },
+      "snippets": {
+        "title": "Textbausteine",
+        "trigger": "Was du sagst",
+        "text": "Was eingefügt wird"
+      },
+      "dictionary": {
+        "title": "Wörterbuch",
+        "learn": "Aus Korrekturen lernen",
+        "learnDescription": "Verbesserst du direkt nach dem Diktieren einen Namen oder Fachbegriff, kommt er zu den eigenen Wörtern. Das Textfeld wird nur auf diesem Computer gelesen."
       }
     }
   },
