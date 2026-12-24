@@ -1,0 +1,17 @@
+name: "fork windows installer"
+# Unsigned Windows build for this fork. Updates point at the fork so an
+# upstream release can't replace the Groq build.
+on:
+  push:
+    branches: [build/windows]
+
+jobs:
+  build:
+    permissions:
+      contents: write
+    uses: ./.github/workflows/build.yml
+    with:
+      platform: "windows-latest"
+      target: "x86_64-pc-windows-msvc"
+      build-args: "--config fork-build.conf.json"
+      upload-artifacts: true
