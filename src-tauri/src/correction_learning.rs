@@ -10,8 +10,11 @@ use tauri::AppHandle;
 /// Longest dictation and field (in words) worth comparing.
 const MAX_DICTATION_WORDS: usize = 500;
 const MAX_CHANGED_WORDS: usize = 3;
-/// Less alike than this is a rewording, not a spelling fix.
-const MIN_SIMILARITY: f64 = 0.5;
+/// Less alike than this is a rewording ("Monday" to "Friday"), not a spelling
+/// fix.
+const MIN_SIMILARITY: f64 = 0.6;
+/// Lower for terms with digits, which are written unlike they sound.
+const MIN_SIMILARITY_WITH_DIGITS: f64 = 0.5;
 
 fn bare(word: &str) -> &str {
     word.trim_matches(|c: char| !c.is_alphanumeric())
@@ -31,7 +34,12 @@ fn worth_learning(old: &str, new: &str, starts_sentence: bool) -> bool {
         return inner_capital;
     }
     let joined = |text: &str| text.to_lowercase().split_whitespace().collect::<String>();
-    if strsim::normalized_levenshtein(&joined(old), &joined(new)) < MIN_SIMILARITY {
+    let needed = if digit {
+        MIN_SIMILARITY_WITH_DIGITS
+    } else {
+        MIN_SIMILARITY
+    };
+    if strsim::normalized_levenshtein(&joined(old), &joined(new)) < needed {
         return false;
     }
     let name = !starts_sentence && new.chars().next().is_some_and(char::is_uppercase);
